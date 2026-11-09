@@ -7,17 +7,17 @@ import { Facebook, Twitter, Linkedin, Search, Instagram, MessageCircle, Users, H
 import { useLinkGlimpseAnalytics } from '@/components/PlausibleEvents';
 
 const socialPreviews = [
-  { name: 'Open Graph Checker', href: '/open-graph-checker', description: 'Audit tags, images, redirects, and indexing signals', icon: Search },
-  { name: 'Facebook', href: '/facebook-open-graph-debugger', description: 'Debug Facebook Open Graph previews', icon: Facebook },
-  { name: 'Twitter / X', href: '/twitter-card-validator', description: 'Validate Twitter Cards and X previews', icon: Twitter },
-  { name: 'LinkedIn', href: '/linkedin-post-preview', description: 'Inspect LinkedIn post previews', icon: Linkedin },
-  { name: 'Instagram', href: '/instagram-social-preview', description: 'Create Instagram social previews', icon: Instagram },
-  { name: 'Mastodon', href: '/mastodon-social-preview', description: 'Generate Mastodon social previews', icon: Users },
-  { name: 'Tumblr', href: '/tumblr-social-preview', description: 'Create Tumblr social previews', icon: MessageCircle },
-  { name: 'Bluesky', href: '/bluesky-social-preview', description: 'Generate Bluesky social previews', icon: Hash },
-  { name: 'Nextdoor', href: '/nextdoor-social-preview', description: 'Create Nextdoor social previews', icon: Hash },
-  { name: 'Google Search', href: '/google-search-preview', description: 'Generate Google search previews', icon: Search },
-];
+  { name: 'Open Graph Checker', analyticsId: 'open-graph-checker', href: '/open-graph-checker', description: 'Audit tags, images, redirects, and indexing signals', icon: Search },
+  { name: 'Facebook', analyticsId: 'facebook', href: '/facebook-open-graph-debugger', description: 'Debug Facebook Open Graph previews', icon: Facebook },
+  { name: 'Twitter / X', analyticsId: 'twitter', href: '/twitter-card-validator', description: 'Validate Twitter Cards and X previews', icon: Twitter },
+  { name: 'LinkedIn', analyticsId: 'linkedin', href: '/linkedin-post-preview', description: 'Inspect LinkedIn post previews', icon: Linkedin },
+  { name: 'Instagram', analyticsId: 'instagram', href: '/instagram-social-preview', description: 'Create Instagram social previews', icon: Instagram },
+  { name: 'Mastodon', analyticsId: 'mastodon', href: '/mastodon-social-preview', description: 'Generate Mastodon social previews', icon: Users },
+  { name: 'Tumblr', analyticsId: 'tumblr', href: '/tumblr-social-preview', description: 'Create Tumblr social previews', icon: MessageCircle },
+  { name: 'Bluesky', analyticsId: 'bluesky', href: '/bluesky-social-preview', description: 'Generate Bluesky social previews', icon: Hash },
+  { name: 'Nextdoor', analyticsId: 'nextdoor', href: '/nextdoor-social-preview', description: 'Create Nextdoor social previews', icon: Hash },
+  { name: 'Google Search', analyticsId: 'google', href: '/google-search-preview', description: 'Generate Google search previews', icon: Search },
+] as const;
 
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -91,7 +91,7 @@ export default function Header() {
             <ul aria-labelledby="mega-menu-full-dropdown-button">
               {socialPreviews.slice(0, 3).map((preview) => (
                 <li key={preview.href}>
-                  <Link onClick={() => analytics.trackPlatformNavigation(preview.name)} href={preview.href} className="block p-3 rounded-lg hover:bg-gray-50 border border-white hover:border-gray-100 transition ease-in-out duration-200">
+                  <Link onClick={() => analytics.trackPlatformNavigation(preview.analyticsId)} href={preview.href} className="block p-3 rounded-lg hover:bg-gray-50 border border-white hover:border-gray-100 transition ease-in-out duration-200">
                     <div className="font-semibold flex items-center">
                       <preview.icon className="mr-2 h-5 w-5 text-gray-600" />
                       {preview.name}
@@ -104,7 +104,7 @@ export default function Header() {
             <ul>
               {socialPreviews.slice(3, 6).map((preview) => (
                 <li key={preview.href}>
-                  <Link onClick={() => analytics.trackPlatformNavigation(preview.name)} href={preview.href} className="block p-3 rounded-lg hover:bg-gray-50 border border-white hover:border-gray-100 transition ease-in-out duration-200">
+                  <Link onClick={() => analytics.trackPlatformNavigation(preview.analyticsId)} href={preview.href} className="block p-3 rounded-lg hover:bg-gray-50 border border-white hover:border-gray-100 transition ease-in-out duration-200">
                     <div className="font-semibold flex items-center">
                       <preview.icon className="mr-2 h-5 w-5 text-gray-600" />
                       {preview.name}
@@ -117,7 +117,7 @@ export default function Header() {
             <ul className="hidden md:block">
               {socialPreviews.slice(6).map((preview) => (
                 <li key={preview.href}>
-                  <Link onClick={() => analytics.trackPlatformNavigation(preview.name)} href={preview.href} className="block p-3 rounded-lg hover:bg-gray-50 border border-white hover:border-gray-100 transition ease-in-out duration-200">
+                  <Link onClick={() => analytics.trackPlatformNavigation(preview.analyticsId)} href={preview.href} className="block p-3 rounded-lg hover:bg-gray-50 border border-white hover:border-gray-100 transition ease-in-out duration-200">
                     <div className="font-semibold flex items-center">
                       <preview.icon className="mr-2 h-5 w-5 text-gray-600" />
                       {preview.name}

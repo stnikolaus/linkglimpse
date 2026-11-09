@@ -6,6 +6,19 @@ import { capturePostHog } from '@/lib/posthog-client';
 type AnalyticsValue = string | number | boolean;
 type AnalyticsProps = Record<string, AnalyticsValue | undefined>;
 
+export type PlatformNavigationId =
+  | 'open-graph-checker'
+  | 'facebook'
+  | 'twitter'
+  | 'linkedin'
+  | 'instagram'
+  | 'threads'
+  | 'mastodon'
+  | 'tumblr'
+  | 'bluesky'
+  | 'nextdoor'
+  | 'google';
+
 export const PRODUCT_EVENTS = {
   previewStarted: 'Preview Started',
   previewSucceeded: 'Preview Succeeded',
@@ -96,7 +109,7 @@ export function useLinkGlimpseAnalytics() {
       url_count: urlCount,
     }),
     trackApiTestCompleted: (success: boolean) => capture(PRODUCT_EVENTS.apiTestCompleted, { success }),
-    trackPlatformNavigation: (platform: string) => capture(PRODUCT_EVENTS.platformNavigation, { platform }),
+    trackPlatformNavigation: (platform: PlatformNavigationId) => capture(PRODUCT_EVENTS.platformNavigation, { platform }),
     trackDistributionClicked: (channel: string, destination: string) => capture(PRODUCT_EVENTS.distributionClicked, {
       channel,
       destination,
