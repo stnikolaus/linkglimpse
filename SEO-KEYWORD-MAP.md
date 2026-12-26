@@ -19,6 +19,7 @@ This map assigns each search intent to one primary indexable URL. Supporting pag
 | URL | Primary intent | Target keyword cluster | Primary CTA |
 | --- | --- | --- | --- |
 | `/blog/twitter-card-preview-not-showing` | Repair a missing X/Twitter preview | Twitter Card preview not showing, Twitter link preview missing, X card image not showing | `/twitter-card-validator` |
+| `/blog/twitter-card-size` | Select X/Twitter Card image dimensions | Twitter Card size, Twitter Card image size, X Card dimensions, summary_large_image size | `/twitter-card-validator` |
 | `/blog/open-graph-image-not-showing` | Repair a missing OG image | Open Graph image not showing, og:image missing, social preview image not working | `/open-graph-checker` |
 | `/blog/linkedin-link-preview-not-updating` | Refresh or repair LinkedIn preview | LinkedIn preview not updating, LinkedIn link image not showing, LinkedIn cache | `/linkedin-post-preview` |
 | `/blog/facebook-link-preview-wrong` | Repair incorrect Facebook preview | Facebook link preview wrong, Facebook preview image not updating, Facebook link image missing | `/facebook-open-graph-debugger` |
@@ -29,6 +30,7 @@ This map assigns each search intent to one primary indexable URL. Supporting pag
 ## Cannibalization rules
 
 - The homepage owns broad multi-platform preview intent; it should not be retitled “Open Graph Checker.”
+- `/blog/twitter-card-size` owns Twitter Card dimensions; `/blog/twitter-cards-optimization` covers tags, card types and examples.
 - `/open-graph-checker` owns the broad OG checker/test/validator cluster.
 - Platform tools own transactional platform-specific checker terms.
 - Articles answer a specific problem or implementation question and link to the matching tool.
