@@ -24,6 +24,7 @@ This map assigns each search intent to one primary indexable URL. Supporting pag
 | `/blog/facebook-link-preview-wrong` | Repair incorrect Facebook preview | Facebook link preview wrong, Facebook preview image not updating, Facebook link image missing | `/facebook-open-graph-debugger` |
 | `/blog/open-graph-image-size` | Select compatible social image dimensions | Open Graph image size, og:image dimensions, social preview aspect ratio | `/open-graph-checker` |
 | `/blog/open-graph-tags-guide` | Copy complete implementation templates | Open Graph tag examples, OG tag template, Open Graph HTML, Next.js Open Graph tags | `/open-graph-checker` |
+| `/blog/linkedin-facebook-x-post-image-sizes` | Select uploaded post image dimensions | LinkedIn post image size, Facebook post image size, Twitter/X post image size | `/` |
 | `/examples/*` | Learn from a concrete diagnostic state | Open Graph report example plus issue-specific long tails | `/open-graph-checker` |
 
 ## Cannibalization rules
@@ -31,5 +32,6 @@ This map assigns each search intent to one primary indexable URL. Supporting pag
 - The homepage owns broad multi-platform preview intent; it should not be retitled “Open Graph Checker.”
 - `/open-graph-checker` owns the broad OG checker/test/validator cluster.
 - Platform tools own transactional platform-specific checker terms.
+- `/blog/open-graph-image-size` owns link-preview images; `/blog/linkedin-facebook-x-post-image-sizes` owns images uploaded directly to a post.
 - Articles answer a specific problem or implementation question and link to the matching tool.
 - Do not create another general “Open Graph guide” or “Open Graph checker” page without first updating this map.

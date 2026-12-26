@@ -83,6 +83,7 @@ For a resilient image:
 - Provide useful `og:image:alt` and `twitter:image:alt` text.
 
 See the **[Open Graph image size guide](/blog/open-graph-image-size)** for formats, crop-safe areas, and platform tradeoffs.
+If you are uploading a picture instead of sharing a link, see **[LinkedIn, Facebook and X post image sizes](/blog/linkedin-facebook-x-post-image-sizes)**.
 
 ## Keep the Preview Accurate
 
