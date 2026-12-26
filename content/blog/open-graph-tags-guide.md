@@ -2,7 +2,7 @@
 title: "Open Graph Tag Examples and Templates for Every Page"
 description: "Copy complete Open Graph tag templates for HTML, Next.js and WordPress, including Twitter Cards, article metadata, images, canonicals, and validation steps."
 date: "2025-01-10"
-updated: "2026-08-03"
+updated: "2026-12-26"
 author: "LinkGlimpse Team"
 category: "Technical SEO"
 tags: ["open graph tags", "og tag template", "open graph example", "next.js metadata", "twitter cards"]
@@ -14,6 +14,23 @@ featured: true
 A complete Open Graph implementation gives social platforms an explicit title, description, image, content type, and canonical share URL instead of making them guess.
 
 Copy the closest template below, replace every placeholder, deploy it in the initial HTML response, and validate the result with the **[Open Graph Checker](/open-graph-checker)**.
+
+## Open Graph Tags at a Glance
+
+Open Graph tags are `<meta>` elements in the page `<head>` that describe how a link should look when it is shared. The [Open Graph protocol](https://ogp.me/) requires four of them: `og:title`, `og:type`, `og:image`, and `og:url`.
+
+| Tag | What it controls | Practical advice |
+| --- | --- | --- |
+| `og:title` | Card headline | Name the page, not the site. Discord trims titles at 70 bytes. |
+| `og:description` | Supporting text | Put the useful part first. WhatsApp suggests about 80 characters. |
+| `og:image` | Share image | Absolute HTTPS URL, 1200×630, ideally under 600 KB. |
+| `og:url` | Page identity | Use the canonical URL without tracking parameters. |
+| `og:type` | Content type | `website` for most pages, `article` for editorial content. |
+| `og:site_name` | Brand name | Keep the brand here instead of repeating it in the title. |
+| `og:image:width`, `og:image:height` | Image dimensions | Lets Facebook render the image on the first share. |
+| `og:image:alt` | Image description | Describe the image for people who cannot see it. |
+
+`twitter:card` is not an Open Graph tag, but add it too. X uses it to choose the card layout, and Discord uses `summary_large_image` to show a large image instead of a small one.
 
 ## Complete HTML Open Graph Template
 
