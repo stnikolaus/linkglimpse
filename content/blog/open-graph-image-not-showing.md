@@ -14,6 +14,8 @@ When an Open Graph image is not showing, test the image as a separate public res
 
 Paste the page into the **[Open Graph Checker](/open-graph-checker)**. The report extracts `og:image`, resolves it against the final page URL, requests the asset, and reports its response type, byte size, and detectable dimensions.
 
+If the image is missing only in Discord, follow the **[Discord embed troubleshooting guide](/blog/discord-embed-not-working)**.
+
 ## Use an Absolute HTTPS URL
 
 The safest implementation is an absolute URL:

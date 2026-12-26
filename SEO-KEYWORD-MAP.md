@@ -21,6 +21,7 @@ This map assigns each search intent to one primary indexable URL. Supporting pag
 | `/blog/twitter-card-preview-not-showing` | Repair a missing X/Twitter preview | Twitter Card preview not showing, Twitter link preview missing, X card image not showing | `/twitter-card-validator` |
 | `/blog/open-graph-image-not-showing` | Repair a missing OG image | Open Graph image not showing, og:image missing, social preview image not working | `/open-graph-checker` |
 | `/blog/linkedin-link-preview-not-updating` | Refresh or repair LinkedIn preview | LinkedIn preview not updating, LinkedIn link image not showing, LinkedIn cache | `/linkedin-post-preview` |
+| `/blog/discord-embed-not-working` | Repair a missing Discord embed | Discord embed not working, Discord link preview not showing, Discord embed cache | `/open-graph-checker` |
 | `/blog/facebook-link-preview-wrong` | Repair incorrect Facebook preview | Facebook link preview wrong, Facebook preview image not updating, Facebook link image missing | `/facebook-open-graph-debugger` |
 | `/blog/open-graph-image-size` | Select compatible social image dimensions | Open Graph image size, og:image dimensions, social preview aspect ratio | `/open-graph-checker` |
 | `/blog/open-graph-tags-guide` | Copy complete implementation templates | Open Graph tag examples, OG tag template, Open Graph HTML, Next.js Open Graph tags | `/open-graph-checker` |
