@@ -1,8 +1,8 @@
 ---
-title: "Twitter Card Size, Tags & Examples"
-description: "Learn Twitter Card image sizes, card types and required meta tags. See examples, fix missing previews and validate links for X before sharing."
+title: "Twitter Card Tags, Types & Examples"
+description: "Learn the Twitter Card types and required meta tags. Copy working examples, fix missing previews and validate links for X before sharing."
 date: "2025-01-01"
-updated: "2026-10-16"
+updated: "2027-01-10"
 author: "LinkGlimpse Team"
 category: "Social Media"
 tags: ["twitter", "twitter cards", "social media", "open graph", "metadata", "debugging"]
@@ -68,6 +68,7 @@ Only implement them when the media player or app destination is genuinely part o
 
 A 1200×630 image is a practical cross-platform source for a large landscape card.
 It is close to the common 1.91:1 social-card ratio and gives platforms enough resolution for larger feed placements.
+For minimums, file limits and crop behavior by card type, see **[Twitter Card size](/blog/twitter-card-size)**.
 
 For reliable delivery:
 
