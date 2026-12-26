@@ -1480,3 +1480,11 @@
     border-top-color: #374151;
   }
 } */
+
+/* Let wide article tables scroll instead of being clipped on small screens. */
+@media (max-width: 767px) {
+  .markdown-content table {
+    display: block;
+    overflow-x: auto;
+  }
+}
